@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1200 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Linea divisora decorativa con nodos de circuito">
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00C8FF" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#00C8FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#89939E" stop-opacity="0.35"/>
+      <stop offset="85%" stop-color="#00C8FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#00C8FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="19" width="1200" height="1.5" fill="url(#divGrad)"/>
+  <circle cx="180" cy="20" r="3" fill="#00C8FF"/>
+  <circle cx="600" cy="20" r="3" fill="#FF3B3B"/>
+  <circle cx="1020" cy="20" r="3" fill="#00C8FF"/>
+</svg>

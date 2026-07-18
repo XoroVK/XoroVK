@@ -1,0 +1,45 @@
+<svg viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Composicion abstracta del proyecto Ofta-Life: interfaz con capas tridimensionales y una forma tipo lente inspirada en optica">
+  <defs>
+    <linearGradient id="ofBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1116"/>
+      <stop offset="100%" stop-color="#12171D"/>
+    </linearGradient>
+    <radialGradient id="lensGrad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#00C8FF" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#00C8FF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00C8FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="260" rx="10" fill="url(#ofBg)"/>
+
+  <!-- layered 3D panels -->
+  <g opacity="0.9">
+    <rect x="60" y="150" width="150" height="70" rx="6" fill="#161c23" stroke="#2a3542"/>
+    <rect x="80" y="130" width="150" height="70" rx="6" fill="#1a2129" stroke="#324054"/>
+    <rect x="100" y="110" width="150" height="70" rx="6" fill="#1f2833" stroke="#00C8FF" stroke-width="1.2"/>
+  </g>
+
+  <!-- lens / eye abstraction, optics motif -->
+  <g transform="translate(340,90)">
+    <circle r="55" fill="url(#lensGrad)"/>
+    <ellipse rx="42" ry="24" fill="none" stroke="#E8EDF2" stroke-width="1.4" opacity="0.85"/>
+    <circle r="13" fill="#080A0D" stroke="#00C8FF" stroke-width="1.6"/>
+    <circle r="5" fill="#00C8FF"/>
+  </g>
+
+  <!-- motion curve -->
+  <path d="M40 230 C 140 200, 220 250, 330 200 C 380 178, 410 190, 450 160" fill="none" stroke="#FF3B3B" stroke-width="1.6" opacity="0.75"/>
+
+  <!-- nav dots for interface -->
+  <g fill="#89939E">
+    <circle cx="118" cy="122" r="2"/>
+    <circle cx="128" cy="122" r="2"/>
+    <circle cx="138" cy="122" r="2"/>
+  </g>
+  <line x1="112" y1="140" x2="230" y2="140" stroke="#00C8FF" stroke-width="1"/>
+  <line x1="112" y1="152" x2="200" y2="152" stroke="#2a3542" stroke-width="1"/>
+  <line x1="112" y1="164" x2="215" y2="164" stroke="#2a3542" stroke-width="1"/>
+
+  <text x="24" y="30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E8EDF2">Ofta-Life</text>
+  <text x="24" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#89939E">Experiencia visual · Optica · React + Three.js</text>
+</svg>

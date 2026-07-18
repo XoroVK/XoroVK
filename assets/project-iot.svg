@@ -1,0 +1,55 @@
+<svg viewBox="0 0 480 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Composicion abstracta de proyectos IoT: sensores, microcontrolador, protocolo MQTT y panel de monitoreo en tiempo real">
+  <defs>
+    <linearGradient id="ioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1116"/>
+      <stop offset="100%" stop-color="#12171D"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="260" rx="10" fill="url(#ioBg)"/>
+
+  <!-- microcontroller chip -->
+  <g transform="translate(90,140)">
+    <rect x="-30" y="-24" width="60" height="48" rx="4" fill="#161c23" stroke="#00C8FF" stroke-width="1.3"/>
+    <g stroke="#00C8FF" stroke-width="1.1">
+      <line x1="-30" y1="-14" x2="-40" y2="-14"/>
+      <line x1="-30" y1="-2" x2="-40" y2="-2"/>
+      <line x1="-30" y1="10" x2="-40" y2="10"/>
+      <line x1="30" y1="-14" x2="40" y2="-14"/>
+      <line x1="30" y1="-2" x2="40" y2="-2"/>
+      <line x1="30" y1="10" x2="40" y2="10"/>
+    </g>
+    <rect x="-14" y="-10" width="28" height="20" rx="2" fill="none" stroke="#89939E"/>
+    <text x="0" y="45" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#89939E">ESP32 / Arduino</text>
+  </g>
+
+  <!-- sensor signals traveling to broker -->
+  <path d="M132 128 C 170 110, 190 130, 220 118" fill="none" stroke="#00C8FF" stroke-width="1.4" opacity="0.85"/>
+  <path d="M132 148 C 170 160, 190 150, 220 155" fill="none" stroke="#FF3B3B" stroke-width="1.4" opacity="0.7"/>
+
+  <!-- MQTT broker node -->
+  <g transform="translate(250,138)">
+    <circle r="20" fill="#161c23" stroke="#E8EDF2" stroke-width="1.2"/>
+    <text x="0" y="4" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#E8EDF2">MQTT</text>
+  </g>
+
+  <!-- signal waveform to dashboard -->
+  <path d="M272 138 C 300 138, 300 110, 330 110" fill="none" stroke="#00C8FF" stroke-width="1.4"/>
+  <polyline points="330,150 342,120 354,160 366,100 378,140" fill="none" stroke="#00C8FF" stroke-width="1.4"/>
+
+  <!-- dashboard panel -->
+  <g transform="translate(340,80)">
+    <rect x="-20" y="-30" width="120" height="60" rx="5" fill="#161c23" stroke="#89939E" stroke-width="1.1"/>
+    <rect x="-12" y="-20" width="30" height="18" fill="none" stroke="#00C8FF" stroke-width="1"/>
+    <rect x="24" y="-20" width="30" height="18" fill="none" stroke="#FF3B3B" stroke-width="1"/>
+    <line x1="-12" y1="8" x2="80" y2="8" stroke="#2a3542"/>
+    <line x1="-12" y1="16" x2="60" y2="16" stroke="#2a3542"/>
+  </g>
+
+  <!-- ambient sensor icon (leaf / droplet for irrigation & environment) -->
+  <g transform="translate(90,210)">
+    <path d="M0 -14 C 10 -6, 10 8, 0 14 C -10 8, -10 -6, 0 -14 Z" fill="none" stroke="#00C8FF" stroke-width="1.3"/>
+  </g>
+
+  <text x="24" y="30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#E8EDF2">Sistemas IoT</text>
+  <text x="24" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#89939E">Sensores · MQTT · Node-RED · Dashboards en tiempo real</text>
+</svg>

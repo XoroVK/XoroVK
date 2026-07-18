@@ -1,0 +1,86 @@
+<svg viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Benjamin Ortega, Software Developer, IoT y Transformacion Digital, Chillan, Chile. Composicion de nodos conectados, una interfaz, una base de datos y un sensor.">
+  <defs>
+    <linearGradient id="bgGradDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080A0D"/>
+      <stop offset="100%" stop-color="#12171D"/>
+    </linearGradient>
+    <linearGradient id="cyanFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00C8FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00C8FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00C8FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowDark" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bgGradDark)"/>
+
+  <!-- faint grid -->
+  <g stroke="#12171D" stroke-width="1" opacity="0.6">
+    <path d="M0 40 H1200 M0 80 H1200 M0 120 H1200 M0 160 H1200 M0 200 H1200 M0 240 H1200 M0 280 H1200" stroke="#1a2129"/>
+  </g>
+
+  <!-- branched energy-tree circuit, right side -->
+  <g stroke="#00C8FF" stroke-width="1.6" fill="none" opacity="0.85">
+    <path d="M760 260 C 800 220, 820 200, 860 190 C 900 180, 920 150, 960 140"/>
+    <path d="M860 190 C 880 170, 900 160, 930 100"/>
+    <path d="M900 160 C 940 165, 970 190, 1020 185"/>
+    <path d="M960 140 C 990 120, 1010 100, 1060 90"/>
+    <path d="M760 260 C 720 250, 690 260, 660 230"/>
+    <path d="M690 260 C 670 280, 650 290, 610 285"/>
+  </g>
+
+  <!-- nodes along the circuit -->
+  <g filter="url(#glowDark)">
+    <circle cx="760" cy="260" r="4.5" fill="#00C8FF"/>
+    <circle cx="860" cy="190" r="4.5" fill="#00C8FF"/>
+    <circle cx="930" cy="100" r="4.5" fill="#FF3B3B"/>
+    <circle cx="960" cy="140" r="4.5" fill="#00C8FF"/>
+    <circle cx="1020" cy="185" r="4.5" fill="#00C8FF"/>
+    <circle cx="1060" cy="90" r="4.5" fill="#00C8FF"/>
+    <circle cx="660" cy="230" r="4.5" fill="#00C8FF"/>
+    <circle cx="610" cy="285" r="4.5" fill="#FF3B3B"/>
+  </g>
+
+  <!-- sensor node with signal pulses -->
+  <g transform="translate(1060,90)">
+    <circle r="14" fill="none" stroke="#00C8FF" stroke-width="1.2" opacity="0.5"/>
+    <circle r="22" fill="none" stroke="#00C8FF" stroke-width="1" opacity="0.25"/>
+    <rect x="-6" y="-6" width="12" height="12" rx="2" fill="#080A0D" stroke="#00C8FF" stroke-width="1.4"/>
+  </g>
+
+  <!-- database cylinder -->
+  <g transform="translate(1020,220)" stroke="#89939E" stroke-width="1.4" fill="#12171D">
+    <ellipse cx="0" cy="0" rx="26" ry="8"/>
+    <path d="M-26 0 L-26 30 A26 8 0 0 0 26 30 L26 0"/>
+    <ellipse cx="0" cy="30" rx="26" ry="8" fill="none"/>
+  </g>
+
+  <!-- software window / interface -->
+  <g transform="translate(840,235)" stroke="#89939E" stroke-width="1.2" fill="#0d1116">
+    <rect x="-46" y="-28" width="92" height="60" rx="4"/>
+    <line x1="-46" y1="-13" x2="46" y2="-13" stroke="#1a2129"/>
+    <circle cx="-38" cy="-20.5" r="2" fill="#FF3B3B"/>
+    <circle cx="-31" cy="-20.5" r="2" fill="#89939E"/>
+    <line x1="-36" y1="0" x2="14" y2="0" stroke="#00C8FF" stroke-width="1"/>
+    <line x1="-36" y1="10" x2="0" y2="10" stroke="#2a3542" stroke-width="1"/>
+    <line x1="-36" y1="20" x2="24" y2="20" stroke="#2a3542" stroke-width="1"/>
+  </g>
+
+  <!-- horizontal accent line -->
+  <rect x="70" y="248" width="360" height="2" fill="url(#cyanFade)"/>
+
+  <!-- text block -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="120" font-size="44" font-weight="700" fill="#E8EDF2">Benjamin Ortega</text>
+    <text x="70" y="156" font-size="19" fill="#00C8FF" letter-spacing="0.5">Software Developer · IoT Builder · Digital Transformation</text>
+    <text x="70" y="184" font-size="14.5" fill="#89939E">Desarrollo soluciones que conectan software, datos y el mundo fisico.</text>
+    <text x="70" y="216" font-size="13" fill="#5c6773" font-style="italic">Building connected digital experiences from interface to sensor.</text>
+    <text x="70" y="270" font-size="13" fill="#89939E">Chillan, Nuble, Chile</text>
+  </g>
+</svg>
